@@ -1,0 +1,1 @@
+{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","name":"io.github.wobuliangren/refractoryspechub","title":"RefractorySpecHub","description":"Refractory brick grades and specifications via RefractorySpecHub MCP.","version":"1.0.0","remotes":[{"type":"streamable-http","url":"https://refractoryspechub.com/api/mcp"}]}
